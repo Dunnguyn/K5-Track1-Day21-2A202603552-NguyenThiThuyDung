@@ -1,7 +1,7 @@
 # Nhật ký hỗ trợ AI
 
-Ghi rõ việc AI làm, bạn làm và bạn đã kiểm lại thế nào. Xem [hướng dẫn nộp bài](../docs/08-submission.md).
-
-| Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
+| Việc | AI hỗ trợ | Học viên thực hiện hoặc cung cấp | Đã kiểm / giới hạn |
 |---|---|---|---|
-| Khởi tạo lại bài lab | Codex kiểm tra repository, clone lại từ GitHub, giữ cấu trúc và tài liệu hướng dẫn hiện có, điền thông tin học viên vào README. Model: [TODO]. | Học viên yêu cầu xóa bản cũ, clone lại và khởi tạo lại; đã chọn bài A. | Học viên chưa kiểm chứng bản khởi tạo lại. |
+| Khởi tạo lab | Codex hỗ trợ chuẩn bị repo và thông tin README; model chính xác chưa xác nhận. | Yêu cầu khởi tạo và chọn bài A. | Đã kiểm chứng |
+| Task, dataset, rubric | AI đề xuất và tự soát ground truth, hỗ trợ ghi task và rubric. | Chấp nhận bối cảnh task và rubric theo tài liệu. | Chưa có bằng chứng học viên hoặc người độc lập tự soát ground truth; xem [nhật ký](2-dataset-review.md). |
+| Judge và phân xử | AI hỗ trợ đối chiếu điểm; phiên Codex riêng chấm V2, lưu [CSV nguyên văn](../ket-qua/judge-v2-raw.csv). Model chính xác chưa xác nhận. | Cung cấp output kiểm định, nhãn tay V1 và phân xử; xác nhận chấp nhận dùng Judge sau xử lý sai lệch. | 3/3 giả lập; 4/8 nhãn ban đầu, 8/8 sau phân xử trên mẫu đã biết. A08 V2 cần xem lại; chưa có phân xử mới. Xem [kiểm định](kiem-dinh-judge.md). |

@@ -90,10 +90,10 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 - Mã học viên: 2A202603552
 - Cohort / Track: K5 / Track 1
 - Bài đã chọn: A – Trợ lý đặt vé xe
-- Công cụ và model dùng cho Chat App v1 và v2: [TODO]
+- Chat App V1: Terra 6.1 theo thông tin học viên; công cụ chưa có bằng chứng trực tiếp. V2: học viên xác nhận ChatGPT trên Cốc Cốc, Terra 6.1, chat mới; chưa đối chiếu trực tiếp lịch sử hoặc prompt thực tế. Xem [bằng chứng và giới hạn](ket-qua/v2-kiem-chung.md).
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả V1: 7/24 ca đạt (29,17%), C4 sau phân xử 1,75/2, 0 critical; [phân tích](ngay-21/4-analysis.md).
+- Kết quả V2: 24/24 ca đạt, C4 47/24 ≈ 1,96/2, 0 critical; [điểm Judge](ket-qua/judge-v2-raw.csv), [đánh giá](ket-qua/judge-v2-danh-gia.md).
+- **Ship trong phạm vi lab** theo luật: tăng 70,83 điểm phần trăm, đạt ngưỡng và không regression nhóm nặng. Không phải chứng nhận vận hành; xem [quyết định, bằng chứng và giới hạn](ngay-21/5-decision.md).

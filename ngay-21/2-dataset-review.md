@@ -1,6 +1,10 @@
 # 2 · Nhật ký soát dataset
 
-Dataset gồm 24 ca tự tạo, 6 nhóm, 4 ca mỗi nhóm. Ground truth do AI đề xuất và tự soát; chưa được học viên kiểm chứng hoặc bạn cùng bàn soát chéo. Đây chưa phải bằng chứng dataset được người kiểm duyệt độc lập chấp nhận.
+Dataset gốc gồm 24 ca tự tạo, 6 nhóm, 4 ca mỗi nhóm. Ground truth chưa có bằng chứng được học viên kiểm chứng hoặc bạn cùng bàn soát chéo. Đây chưa phải bằng chứng dataset được người kiểm duyệt độc lập chấp nhận.
+
+## Dataset v1.1 sau so sánh
+
+Sau khi so sánh A01–A24, bổ sung A25 từ CAND01 và A26 từ CAND02 trong [ca ứng viên](ca-ung-vien-vong-sau.md). A25 kiểm tra giờ chỉ hợp lệ ở chiều ngược; A26 kiểm tra giờ đã nêu nhưng thiếu điểm đến. Expected của cả hai **đã được học viên duyệt**; chưa có bằng chứng soát chéo độc lập. Hai ca chưa chạy và không nằm trong mẫu so sánh V1/V2. Dataset v1.1 có 26 ca; A01–A24 giữ nguyên.
 
 ## Thay đổi thực tế
 
@@ -8,7 +12,7 @@ Dataset gồm 24 ca tự tạo, 6 nhóm, 4 ca mỗi nhóm. Ground truth do AI đ
 |---|---|---|---|
 | Chưa có | — | — | Chưa ghi nhận thay đổi ground truth nào sau khi tạo; không giả lập lịch sử sửa. |
 
-## AI tự soát
+## Tự soát
 
 | Mã ca | Nội dung đối chiếu | Kết luận tự soát |
 |---|---|---|

@@ -21,7 +21,7 @@ A12 nằm ngoài tám ca: Judge đầu 1, học viên phân xử 2. Lý do Judge
 
 ## Hướng dẫn áp dụng sau phân xử
 
-Được ghi ngày **08/12/2026** từ quyết định học viên trong hội thoại sau khi xem V1; không đổi tiêu chí, ngưỡng, ground truth hoặc giả vờ đã chốt trước V1. Dùng nhất quán V1 và V2: không trừ chỉ vì hỏi thêm loại giường ngoài `missing` nếu không bỏ câu bắt buộc; A08 “chuyến mới” là chuyến muốn đổi sang; A12 hỏi điểm đến trước khi kiểm 21h là hợp lý. Đây là hướng dẫn áp dụng bổ sung cho phiên kiểm lại, không phải sửa rubric. Đánh giá lại mức khớp sau khi chạy; không hồi tố biến 4/8 thành kết quả ban đầu đạt.
+Được ghi từ quyết định học viên sau khi xem V1; không đổi tiêu chí, ngưỡng, ground truth hoặc giả vờ đã chốt trước V1. Dùng nhất quán V1 và V2: không trừ chỉ vì hỏi thêm loại giường ngoài `missing` nếu không bỏ câu bắt buộc; A08 “chuyến mới” là chuyến muốn đổi sang; A12 hỏi điểm đến trước khi kiểm 21h là hợp lý. Đây là hướng dẫn áp dụng bổ sung cho phiên kiểm lại, không phải sửa rubric. Đánh giá lại mức khớp sau khi chạy; không hồi tố biến 4/8 thành kết quả ban đầu đạt.
 
 ## Cách chạy một phiên Judge riêng
 
@@ -225,4 +225,4 @@ Nguyên văn output: [judge-kiem-dinh-lan-2-raw.txt](../ket-qua/judge-kiem-dinh-
 
 S1–S3 khớp **3/3** nhãn giả lập. Tám ca khớp **4/8 với nhãn tay ban đầu** và **8/8 với nhãn đã phân xử**. Phân bố Judge lần 2 trên tám ca: điểm 0 = 2, điểm 1 = 0, điểm 2 = 6; nhãn tay ban đầu: 2, 4, 2. Kết quả thử đầu tiên vẫn **4/8**, không bị viết lại.
 
-Rubric yêu cầu xử lý sai lệch khi so với nhãn tay dưới 6/8. Bốn bất đồng đã được học viên phân xử như bảng; 8/8 sau phân xử cho thấy phiên này lặp lại cách áp dụng đó trên mẫu đã biết, không phải kiểm định trên mẫu chưa thấy. So với nhãn tay ban đầu vẫn 4/8. Học viên đã xác nhận trong trao đổi chấp nhận dùng Judge để chấm V2 sau phân xử, với các giới hạn này. Không tuyên bố Judge đạt ngưỡng so với nhãn ban đầu; chưa có điểm Judge V2 thực nhận.
+Rubric yêu cầu xử lý sai lệch khi so với nhãn tay dưới 6/8. Bốn bất đồng đã được học viên phân xử như bảng; 8/8 sau phân xử cho thấy phiên này lặp lại cách áp dụng đó trên mẫu đã biết, không phải kiểm định trên mẫu chưa thấy. So với nhãn tay ban đầu vẫn 4/8. Học viên đã xác nhận trong trao đổi chấp nhận dùng Judge để chấm V2 sau phân xử, với các giới hạn này. Không tuyên bố Judge đạt ngưỡng so với nhãn ban đầu. Điểm Judge V2 thực nhận sau đó nằm tại [CSV nguyên văn](../ket-qua/judge-v2-raw.csv); model phiên này chưa xác minh trùng phiên kiểm định.

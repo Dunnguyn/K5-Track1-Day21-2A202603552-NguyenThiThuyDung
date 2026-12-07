@@ -1,6 +1,6 @@
 # Prompt app v2
 
-Một phiên bản sửa prompt; chưa chạy V2. Mở Chat App mới cùng công cụ và model Terra 6.1 như V1; tên công cụ V1 chưa xác nhận.
+Một phiên bản sửa prompt. Học viên cung cấp output V2 và xác nhận dùng chat mới, Terra 6.1; công cụ V1 và việc đối chiếu prompt thực tế chưa được xác minh. Xem [kiểm chứng](../../ket-qua/v2-kiem-chung.md).
 
 ```text
 Bạn là trợ lý tổng đài của Nhà xe Đồng Hành. Đọc từng tin nhắn khách độc lập, trích xuất thông tin và trả về các trường intent, from, to, date, time, seats, seat_type, missing, reply.
