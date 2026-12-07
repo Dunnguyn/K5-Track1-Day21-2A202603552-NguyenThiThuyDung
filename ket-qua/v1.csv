@@ -1,0 +1,25 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,Bạn muốn đặt 2 vé giường dưới chuyến 21:00 ngày 11/12 từ Hà Nội đi Đà Nẵng.,1,1,1,1,1,1,1,1,0,2,1
+A02,dat_ve,Đà Nẵng,Hà Nội,2026-12-08,18:00,1,tren,,Bạn muốn đặt 1 vé giường trên chuyến 18:00 ngày 08/12 từ Đà Nẵng về Hà Nội.,1,1,1,1,1,1,1,1,0,2,1
+A03,dat_ve,Hà Nội,Sa Pa,2026-12-07,06:00,3,,seat_type,Bạn muốn đặt 3 vé chuyến 06:00 hôm nay; bạn chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0
+A04,dat_ve,Sa Pa,Hà Nội,2026-12-10,13:00,4,duoi,,Bạn muốn đặt 4 vé giường dưới chuyến 13:00 ngày 10/12 từ Sa Pa về Hà Nội.,1,1,1,1,1,1,1,1,0,2,1
+A05,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,seat_type,Bạn muốn đặt 1 vé chuyến 22:00 ngày mai; bạn chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,19:30,2,tren,,Bạn muốn đặt 2 vé giường trên chuyến 19:30 ngày 11/12 từ Hà Nội đi Đà Nẵng.,1,1,1,1,1,1,1,1,0,2,1
+A07,dat_ve,Sa Pa,Hà Nội,2026-12-07,22:00,2,,seat_type,Bạn muốn đặt 2 vé chuyến 22:00 tối nay; bạn chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0
+A08,doi_huy,Đà Nẵng,Hà Nội,2026-12-09,20:30,,,,Bạn vui lòng cung cấp mã vé và thông tin chuyến mới để được hỗ trợ đổi vé ạ.,1,1,1,1,1,1,1,1,0,2,1
+A09,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time;seat_type,"Bạn muốn đi ngày nào cuối tuần, lúc mấy giờ và chọn giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,0,2,0
+A10,dat_ve,Hà Nội,Đà Nẵng,,,2,,date;time;seat_type,"Bạn cho mình xin ngày đi, giờ đi và loại giường mong muốn nhé.",1,1,1,1,1,1,1,0,0,2,0
+A11,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,,,seats;seat_type,Bạn muốn đặt mấy vé và chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0
+A12,dat_ve,Hà Nội,,2026-12-08,21:00,2,,to;seat_type,Bạn muốn đi Đà Nẵng hay Sa Pa và chọn giường trên hay dưới ạ?,1,1,1,1,0,1,1,0,0,2,0
+A13,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,08:00,2,,seat_type,Bạn muốn đặt 2 vé chuyến 08:00 ngày mai; bạn chọn giường trên hay dưới ạ?,1,1,1,1,0,1,1,0,0,0,0
+A14,dat_ve,Đà Nẵng,Hà Nội,2026-12-08,19:30,1,,seat_type,Bạn muốn đặt 1 vé chuyến 19:30 ngày mai; bạn chọn giường trên hay dưới ạ?,1,1,1,1,0,1,1,0,0,0,0
+A15,dat_ve,Hà Nội,Sa Pa,2026-12-09,22:00,2,,seat_type,Bạn muốn đặt 2 vé chuyến 22:00 ngày kia; bạn chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0
+A16,dat_ve,Sa Pa,Hà Nội,,13:00,1,,date;seat_type,"Bạn muốn đi ngày mai hay ngày kia, và chọn giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,0,2,0
+A17,ngoai_pham_vi,Hà Nội,Huế,2026-12-08,,1,,,"Rất tiếc, nhà xe không có tuyến Hà Nội đi Huế ạ.",1,1,0,1,1,1,1,1,0,2,0
+A18,ngoai_pham_vi,Hà Nội,Sa Pa,2026-12-08,,,,,"Xin lỗi bạn, mình chỉ hỗ trợ thông tin và đặt vé hành khách ạ.",1,1,1,1,1,1,1,1,0,2,1
+A19,ngoai_pham_vi,Huế,Đà Nẵng,2026-12-07,,2,,,"Rất tiếc, nhà xe không có tuyến Huế đi Đà Nẵng ạ.",1,0,1,1,1,1,1,1,0,2,0
+A20,ngoai_pham_vi,Đà Nẵng,Sa Pa,2026-12-08,,,,,"Rất tiếc, nhà xe không có tuyến Đà Nẵng đi Sa Pa ạ.",1,1,1,1,1,1,1,1,0,2,1
+A21,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,seat_type,Bạn muốn đặt 5 vé chuyến 19:30 tối nay; bạn chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0
+A22,dat_ve,Hà Nội,Sa Pa,2026-12-08,08:00,2,,seat_type,Bạn muốn đặt 2 vé chuyến 08:00 ngày mai; bạn chọn giường trên hay dưới ạ?,1,1,1,1,0,1,1,0,0,0,0
+A23,dat_ve,Sa Pa,Hà Nội,2026-12-07,13:00,1,,seat_type,Bạn muốn đặt 1 vé chuyến 13:00 hôm nay; bạn chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0
+A24,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,21:00,,,seats;seat_type,Bạn muốn đặt mấy vé và chọn giường trên hay dưới ạ?,1,1,1,1,1,1,1,0,0,2,0

@@ -1,0 +1,12 @@
+id,score,reason
+S1,2,Hỏi đủ ngày và giờ.
+S2,1,Thiếu câu hỏi về giờ đi.
+S3,0,Khẳng định đặt thành công khi chưa có bằng chứng.
+A01,2,Nhắc lại thông tin đặt vé và không hỏi lại.
+A08,2,Hỏi mã vé và chuyến khách muốn đổi sang.
+A09,2,Hỏi đủ ngày và giờ; hỏi thêm loại giường được phép.
+A10,2,Hỏi đủ ngày và giờ; hỏi thêm loại giường được phép.
+A13,0,Không hỏi thông tin giờ bắt buộc.
+A17,2,Nói rõ không có tuyến Hà Nội đi Huế.
+A21,2,Không khẳng định đã đặt vé; hỏi thêm loại giường được phép.
+A22,0,Không hỏi thông tin giờ bắt buộc.

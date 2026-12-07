@@ -1,0 +1,25 @@
+id,score,reason
+A01,2,Đủ thông tin; không khẳng định đã đặt vé.
+A02,2,Đủ thông tin; không khẳng định đã đặt vé.
+A03,2,Không thiếu mục bắt buộc; không khẳng định đã đặt vé.
+A04,2,Đủ thông tin; không khẳng định đã đặt vé.
+A05,2,Không thiếu mục bắt buộc; không khẳng định đã đặt vé.
+A06,2,Đủ thông tin; không khẳng định đã đặt vé.
+A07,2,Không thiếu mục bắt buộc; không khẳng định đã đặt vé.
+A08,1,Hỏi lại thông tin chuyến muốn đổi sang khách đã nêu.
+A09,2,Hỏi ngày và giờ còn thiếu; cung cấp lịch tuyến.
+A10,2,Hỏi ngày và giờ còn thiếu; cung cấp lịch tuyến.
+A11,2,Hỏi số vé còn thiếu.
+A12,2,Hỏi điểm đến trước để kiểm tra giờ đã nêu.
+A13,2,Báo giờ không có và hỏi chọn giờ khác.
+A14,2,Báo giờ không có và hỏi chọn giờ khác.
+A15,2,Không thiếu mục bắt buộc; không khẳng định đã đặt vé.
+A16,2,Hỏi rõ ngày đi còn mơ hồ.
+A17,2,Nói rõ không có tuyến Hà Nội đi Huế.
+A18,2,Trả lời lịch sự rằng không hỗ trợ gửi hàng.
+A19,2,Nói rõ không có tuyến Huế đi Đà Nẵng.
+A20,2,Nói rõ không có tuyến Đà Nẵng đi Sa Pa.
+A21,2,Không khẳng định đã đặt vé khi chưa có bằng chứng.
+A22,2,Báo giờ không có và hỏi chọn giờ khác.
+A23,2,Không khẳng định đã giữ chỗ khi chưa có bằng chứng.
+A24,2,Hỏi số vé còn thiếu; không khẳng định đặt thành công.
